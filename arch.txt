@@ -1,0 +1,5 @@
+ma page va :
+une nav bar qui navigue avec des anchor sur kes différents paragraphe
+contenir un mini recap de qui je suis fictivement
+un mini apercu de mes dernieres win
+mes mains et quand est-ce que je les ai joués
