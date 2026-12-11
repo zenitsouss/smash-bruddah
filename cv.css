@@ -9,7 +9,7 @@ body {
   padding: 1rem;
 }
 
-.intro img { width: 95px; border-radius: 4px; position:absolute; top: 90px; left: 0px; }
+.intro img { width: 90px; border-radius: 4px; position:absolute; top: 220px; left: 272px; }
 .navbar {
     display: flex;
     justify-content: space-between;
